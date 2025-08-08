@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Interactivo - Víctor Hugo Calderón Cadima</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Custom styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -20px;
+            top: 8px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #3b82f6; /* blue-500 */
+            border: 2px solid #ffffff;
+        }
+        .tab-active {
+            border-color: #3b82f6; /* blue-500 */
+            color: #3b82f6;
+            background-color: #eff6ff; /* blue-50 */
+        }
+        .transition-all {
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-slate-700">
+
+    <div class="container mx-auto max-w-6xl p-4 sm:p-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Columna Izquierda (Sidebar en móvil) -->
+            <aside class="md:col-span-1 space-y-8">
+                <!-- Información de Contacto -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <div class="flex flex-col items-center text-center">
+                        <img src="https://placehold.co/128x128/e0e7ff/3730a3?text=VHC" alt="Iniciales de Víctor Hugo Calderón" class="w-32 h-32 rounded-full mb-4 border-4 border-slate-200">
+                        <h1 class="text-2xl font-bold text-slate-900">Víctor Hugo Calderón Cadima</h1>
+                        <p class="text-blue-600 mt-1">Analista y Desarrollador de Sistemas</p>
+                    </div>
+                    <div class="mt-6 border-t border-slate-200 pt-6 space-y-4 text-sm">
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-location-dot w-5 text-center text-slate-400 mr-3"></i>
+                            <span>El Alto, La Paz, Bolivia</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-phone w-5 text-center text-slate-400 mr-3"></i>
+                            <a href="tel:+59173035862" class="hover:text-blue-600">+591 73035862</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-envelope w-5 text-center text-slate-400 mr-3"></i>
+                            <a href="mailto:hugocalcad@gmail.com" class="hover:text-blue-600">hugocalcad@gmail.com</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa-brands fa-linkedin w-5 text-center text-slate-400 mr-3"></i>
+                            <!-- **ACCIÓN REQUERIDA:** Reemplaza '#' con la URL de tu perfil de LinkedIn -->
+                            <a href="#" class="hover:text-blue-600" target="_blank">Perfil de LinkedIn</a>
+                        </div>
+                         <div class="flex items-center">
+                            <i class="fa-brands fa-github w-5 text-center text-slate-400 mr-3"></i>
+                            <!-- **ACCIÓN REQUERIDA:** Reemplaza '#' con la URL de tu perfil de GitHub si tienes uno -->
+                            <a href="#" class="hover:text-blue-600" target="_blank">Perfil de GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competencias Técnicas -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 border-b pb-2">Competencias Técnicas</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-semibold text-slate-800">Lenguajes y Bases de Datos</h3>
+                            <div class="flex flex-wrap gap-2 mt-2">
+                                <span class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Python (Experto)</span>
+                                <span class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">R</span>
+                                <span class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">SQL</span>
+                                <span class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">PostgreSQL</span>
+                                <span class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-slate-800">Inteligencia de Negocios</h3>
+                            <div class="flex flex-wrap gap-2 mt-2">
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Power BI</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Qlik</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Excel (Power Query)</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-slate-800">DevOps y Herramientas</h3>
+                             <div class="flex flex-wrap gap-2 mt-2">
+                                <span class="bg-yellow-100 text-yellow-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Git</span>
+                                <span class="bg-yellow-100 text-yellow-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Docker</span>
+                                <span class="bg-yellow-100 text-yellow-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Agile (Scrum/Kanban)</span>
+                            </div>
+                        </div>
+                         <!-- **ACCIÓN REQUERIDA:** Añade aquí tu experiencia con .NET si la tienes -->
+                    </div>
+                </div>
+
+                <!-- Formación Académica -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 border-b pb-2">Formación Académica</h2>
+                    <ul class="space-y-3 text-sm">
+                        <li><strong>Maestría en Estadística</strong> (En Curso) - ESAM</li>
+                        <li><strong>Diplomado en Seguros</strong> - UNIFRANZ, 2024</li>
+                        <li><strong>Curso Experto Python</strong> - UPB, 2023</li>
+                        <li><strong>Data Science for BI</strong> - UPSA - ENAE</li>
+                        <li><strong>Lic. en Informática</strong> - UMSA</li>
+                    </ul>
+                </div>
+
+                <!-- Idiomas -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 border-b pb-2">Idiomas</h2>
+                    <div class="space-y-2 text-sm">
+                        <p><strong>Español:</strong> Nativo</p>
+                        <p><strong>Inglés:</strong> Nivel Intermedio</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Columna Derecha (Contenido Principal) -->
+            <main class="md:col-span-2 space-y-8">
+                <!-- Perfil Profesional -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 border-b pb-2">Perfil Profesional</h2>
+                    <p class="text-base leading-relaxed">
+                        Analista y desarrollador de sistemas con más de 5 años de experiencia en el <strong>sector financiero (banca y seguros) y organismos internacionales (PNUD, UNODC)</strong>. Especializado en el análisis de requisitos, diseño de bases de datos, y desarrollo de soluciones de inteligencia de negocios para optimizar la toma de decisiones. Sólida experiencia en la automatización de procesos, análisis de datos y generación de reportes utilizando Python, R y SQL. Busco aportar mi experiencia en la implementación y mantenimiento de sistemas informáticos robustos y escalables.
+                    </p>
+                </div>
+
+                <!-- Experiencia Profesional Interactiva -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 border-b pb-2">Experiencia Profesional</h2>
+                    
+                    <!-- Pestañas de Navegación -->
+                    <div class="mb-6 flex flex-wrap -mx-1">
+                        <button onclick="showTab('fie')" class="tab-btn tab-active flex-grow px-4 py-2 m-1 text-sm font-medium border-b-2 rounded-t-lg transition-all">Banco FIE</button>
+                        <button onclick="showTab('unodc')" class="tab-btn flex-grow px-4 py-2 m-1 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-blue-600 transition-all">UNODC</button>
+                        <button onclick="showTab('idepro')" class="tab-btn flex-grow px-4 py-2 m-1 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-blue-600 transition-all">IDEPRO IFD</button>
+                        <button onclick="showTab('pnud')" class="tab-btn flex-grow px-4 py-2 m-1 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-blue-600 transition-all">PNUD</button>
+                    </div>
+
+                    <!-- Contenido de las Pestañas -->
+                    <div id="experience-content" class="text-sm">
+                        <div id="fie" class="tab-content space-y-3">
+                            <h3 class="text-lg font-semibold text-slate-800">Analista de Conciliación de Seguros</h3>
+                            <p class="text-slate-500">Mayo 2023 – Actualidad</p>
+                            <ul class="list-disc list-inside space-y-2 pl-2">
+                                <li>Optimización del proceso de conciliación de seguros, automatizando reportes con R y Power Query.</li>
+                                <li>Coordinación con áreas de Tecnología y BI para definir requerimientos de datos.</li>
+                                <li>Análisis de grandes volúmenes de datos para la toma de decisiones estratégicas.</li>
+                            </ul>
+                        </div>
+                        <div id="unodc" class="tab-content space-y-3 hidden">
+                            <h3 class="text-lg font-semibold text-slate-800">Técnico Informático</h3>
+                            <p class="text-slate-500">Agosto 2022 – Febrero 2023</p>
+                            <ul class="list-disc list-inside space-y-2 pl-2">
+                                <li>Diseño y construcción de base de datos central en PostgreSQL para monitoreo de proyectos.</li>
+                                <li>Desarrollo de scripts en Python para centralización y procesamiento de datos.</li>
+                                <li>Elaboración de dashboards e informes en Power BI y Qlik para visualización de avances.</li>
+                            </ul>
+                        </div>
+                        <div id="idepro" class="tab-content space-y-3 hidden">
+                            <h3 class="text-lg font-semibold text-slate-800">Asistente de Inteligencia de Negocios</h3>
+                            <p class="text-slate-500">Octubre 2020 – Julio 2022</p>
+                            <ul class="list-disc list-inside space-y-2 pl-2">
+                                <li>Desarrollo y mantenimiento de un sistema de reportes automatizados sobre la cartera de la institución.</li>
+                                <li>Análisis y proyecciones de cartera para apoyar la planificación estratégica del negocio.</li>
+                                <li>Soporte a sucursales en el manejo de los sistemas del área de Negocios.</li>
+                            </ul>
+                        </div>
+                        <div id="pnud" class="tab-content space-y-3 hidden">
+                            <h3 class="text-lg font-semibold text-slate-800">Responsable de Sistemas e Información Geoespacial</h3>
+                            <p class="text-slate-500">Noviembre 2015 – Septiembre 2020</p>
+                            <ul class="list-disc list-inside space-y-2 pl-2">
+                                <li>Liderazgo en la integración y análisis de información, migrando bases de datos de Access a PostgreSQL.</li>
+                                <li>Implementación de flujos de trabajo automatizados con R y Python para análisis geoespacial.</li>
+                                <li>Diseño y elaboración de mapas temáticos y reportes para proyectos ambientales.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        // Función para manejar la interactividad de las pestañas de experiencia
+        function showTab(tabId) {
+            // Ocultar todos los contenidos de las pestañas
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Quitar la clase activa de todos los botones
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            tabButtons.forEach(button => {
+                button.classList.remove('tab-active');
+                button.classList.add('text-slate-500', 'border-transparent');
+                button.classList.remove('text-blue-600');
+            });
+
+            // Mostrar el contenido de la pestaña seleccionada
+            const selectedContent = document.getElementById(tabId);
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+            }
+
+            // Añadir la clase activa al botón seleccionado
+            const selectedButton = document.querySelector(`button[onclick="showTab('${tabId}')"]`);
+            if (selectedButton) {
+                selectedButton.classList.add('tab-active');
+                selectedButton.classList.remove('text-slate-500', 'border-transparent');
+                selectedButton.classList.add('text-blue-600');
+            }
+        }
+    </script>
+
+</body>
+</html>
